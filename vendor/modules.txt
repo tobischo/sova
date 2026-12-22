@@ -95,7 +95,7 @@ github.com/wailsapp/go-webview2/internal/w32
 github.com/wailsapp/go-webview2/pkg/combridge
 github.com/wailsapp/go-webview2/pkg/edge
 github.com/wailsapp/go-webview2/webviewloader
-# github.com/wailsapp/wails/v2 v2.17.2
+# github.com/wailsapp/wails/v2 v2.17.3
 ## explicit; go 1.26.0
 github.com/wailsapp/wails/v2
 github.com/wailsapp/wails/v2/internal/app
